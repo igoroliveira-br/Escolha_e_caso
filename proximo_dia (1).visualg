@@ -1,0 +1,29 @@
+algoritmo "proximo_dia"
+
+var
+  dia: caractere
+
+inicio
+  escreval("Digite o dia da semana por extenso: ")
+  leia(dia)
+
+  escolha Maiusc(dia)
+    caso "DOMINGO"
+      escreval("O próximo dia é: SEGUNDA")
+    caso "SEGUNDA"
+      escreval("O próximo dia é: TERÇA")
+    caso "TERÇA", "TERCA"
+      escreval("O próximo dia é: QUARTA")
+    caso "QUARTA"
+      escreval("O próximo dia é: QUINTA")
+    caso "QUINTA"
+      escreval("O próximo dia é: SEXTA")
+    caso "SEXTA"
+      escreval("O próximo dia é: SÁBADO")
+    caso "SÁBADO"
+      escreval("O próximo dia é: DOMINGO")
+    outrocaso
+      escreval("Dia inválido!")
+  fimescolha
+
+fimalgoritmo
